@@ -187,7 +187,6 @@ Como ficou:
 - A rubrica obriga a justificar cada nível **com o contexto** do estudante. Por isso o mesmo código aparece como severidade Baixa no laboratório e Crítica em produção exposta.
 - Dois casos de teste já usam o formato, para comparação: o `app.py` ([simulação 1](docs/simulacoes/01-analise-do-app-py.md)) e o servidor Ubuntu ([simulação 3](docs/simulacoes/03-servidor-ubuntu-exposto.md)).
 
-Extra feito além do pedido: o **scanner estático** em `lab/scanner/`, que dá uma evidência objetiva do antes e depois.
 
 ---
 
@@ -208,9 +207,8 @@ Extra feito além do pedido: o **scanner estático** em `lab/scanner/`, que dá 
 | Varreduras, ataques, logs de servidor e diff | [`lab/evidencias/`](lab/evidencias/) | **Reais.** Saída da execução do laboratório local |
 | Conversas com o agente (análise, correção, servidor Ubuntu, comparação com chat genérico) | [`docs/simulacoes/`](docs/simulacoes/) | **Simuladas.** Escritas à mão para ilustrar o comportamento esperado |
 
-As quatro conversas em `docs/simulacoes/` **não são capturas do Hermes**. Cada uma traz um aviso no topo. O que elas afirmam sobre o código (linhas, resultados dos testes) vem das evidências reais, mas as falas do agente são ilustrativas.
 
-> 📸 **Para o portfólio:** rode o Hermes de verdade na pasta do projeto e substitua as simulações por prints reais: (1) a análise do `app.py`, (2) as perguntas de contexto sobre o servidor Ubuntu, (3) a mesma pergunta em um chat genérico, lado a lado. Evidência real pesa mais no portfólio.
+
 
 ---
 
